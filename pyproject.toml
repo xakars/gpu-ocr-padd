@@ -1,0 +1,23 @@
+[project]
+name = "fastAPI_ocr"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = "==3.11.*"
+dependencies = [
+    "fastapi[standard]>=0.128.4",
+    "paddleocr>=3.4.0",
+    "paddlepaddle-gpu==3.2.0",
+]
+
+[[tool.uv.index]]
+name = "paddle-stable"
+url = "https://www.paddlepaddle.org.cn/packages/stable/cu118/"
+explicit = true
+
+[tool.uv.sources]
+paddlepaddle-gpu = { index = "paddle-stable" }
+
+[project.optional-dependencies]
+dev = [
+]
